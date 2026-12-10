@@ -1,0 +1,35 @@
+{
+    "name": "oxlabs/module-oxpay",
+    "description": "OxPay Crypto Payment Gateway for Magento 2 / Adobe Commerce (USDT, USDC, TON, SOL, BTC - Non-Custodial or Custodial)",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "license": "MIT",
+    "homepage": "https://oxwallet.app/oxpay",
+    "authors": [
+        {
+            "name": "OxWallet / OxLabs",
+            "homepage": "https://oxwallet.app"
+        }
+    ],
+    "require": {
+        "php": "^8.1 || ^8.2 || ^8.3",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "magento/framework": "^103.0",
+        "magento/module-checkout": "^100.4",
+        "magento/module-payment": "^100.4",
+        "magento/module-sales": "^103.0"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "OxLabs\\OxPay\\": ""
+        }
+    },
+    "support": {
+        "source": "https://github.com/Oxchanger/oxpay-magento2",
+        "issues": "https://github.com/Oxchanger/oxpay-magento2/issues"
+    }
+}
